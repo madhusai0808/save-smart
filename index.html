@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💰 SaveSmart – Every Rupee Matters</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💰 SaveSmart</h1>
+
+<p class="tagline">Spend Smart Today, Secure Tomorrow</p>
+
+<div class="card">
+
+<input
+type="text"
+id="title"
+placeholder="Expense Name">
+
+<input
+type="number"
+id="amount"
+placeholder="Amount">
+
+<select id="category">
+
+<option>Junk Food</option>
+
+<option>Shopping</option>
+
+<option>Travel</option>
+
+<option>Entertainment</option>
+
+<option>Others</option>
+
+</select>
+
+<button onclick="addExpense()">
+
+Add Expense
+
+</button>
+
+</div>
+
+<div class="dashboard">
+
+  <div class="box">
+    <h3>💰 Money Saved</h3>
+    <h2 id="saved">₹0</h2>
+  </div>
+
+  <div class="card">
+<h2>🎯 Savings Goal</h2>
+
+<input type="number" id="goalAmount" placeholder="Enter your goal (Example: 50000)">
+
+<button onclick="checkGoal()">Check Progress</button>
+
+<p id="goalMessage"></p>
+
+  </div>
+
+<div class="box">
+
+<h3>Total</h3>
+
+<h2 id="total">₹0</h2>
+
+</div>
+
+<div class="box">
+
+<h3>Weekly</h3>
+
+<h2 id="week">₹0</h2>
+
+</div>
+
+<div class="box">
+
+<h3>Monthly</h3>
+
+<h2 id="month">₹0</h2>
+
+</div>
+
+<div class="box">
+
+<h3>Yearly</h3>
+
+<h2 id="year">₹0</h2>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Think Before You Spend</h2>
+
+<p id="message">
+
+Every rupee saved today builds a better tomorrow.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Expense History</h2>
+
+<ul id="history">
+
+</ul>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+  <footer>
+Made by A.madhu sai | Hackathon 2026
+  </footer>
+</body>
+
+</html>
